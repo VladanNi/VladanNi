@@ -32,6 +32,16 @@ Shopify e-commerce development, including catalog migration, custom discount log
 ### [Actinium Agency](https://actiniumagency.com)
 Independent development practice serving international clients and agency partners. Work includes custom web applications, WordPress and Elementor development, WooCommerce and Shopify implementations, migrations, integrations and performance optimization.
 
+## Public code samples
+
+| Repository | Focus |
+| --- | --- |
+| [Next.js SaaS Starter](https://github.com/VladanNi/nextjs-saas-starter) | Authentication, server actions, user-scoped database access |
+| [AI Image Metadata Generator](https://github.com/VladanNi/ai-image-metadata-generator) | OpenAI vision integration, upload validation and JSON export |
+| [WordPress Elementor Toolkit](https://github.com/VladanNi/wordpress-elementor-toolkit) | Custom PHP plugin, Elementor widget API and dynamic controls |
+
+These are newly developed standalone portfolio examples, separate from commercial source code. See each README for setup instructions and verification limitations.
+
 ## What I can help with
 
 - Full-stack application development and SaaS product engineering
